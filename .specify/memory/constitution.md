@@ -1,15 +1,10 @@
 <!--
 Sync Impact Report
-- Version change: 1.0.0 (draft) → 1.1.0 (ratified; MINOR: added principles and quality gates).
-- Modified principles: I → II–III (SDD and completeness); II → IV (bonus integrity);
-  III → V (security); IV → VII (quality and production readiness); V → VI (simplicity).
-- Added principles: I (product mission and full lifecycle), III (requirements completeness).
-- Expanded workflow: mandatory Clarify, Checklist, Analyze, Converge and end-to-end checks.
-- Removed sections: none; temporary project status remains in the functional specification.
-- Template resolution: successful; all nine installed Spec Kit skills covered by the workflow.
-- Ratification: owner explicitly approved on 2026-12-24, including use of applicable Spec Kit checks.
-- Follow-up TODOs: none in the constitution; technical decisions remain for subsequent SDD stages.
-- Remove this report before committing the ratified constitution.
+- Version change: 1.1.0 → 1.2.0 (MINOR).
+- Modified principles: III (scope of completeness), VI (MVP-1 scenario selection).
+- Added/removed sections: none. No changes to agreed UC, checks or implementation.
+- Follow-up: apply scope criteria during Specify and subsequent reviews. No deferred placeholders.
+- Remove this report before committing.
 -->
 
 # Новая_лояльность Constitution
@@ -42,6 +37,10 @@ Sync Impact Report
   пропускать нельзя. Ошибки или недоступность обязательной проверки блокируют переход до решения.
 
 ### III. Полнота и согласованность требований
+
+- Полнота требований оценивается в границах MVP-1 по принципу VI. При сквозном разборе
+  достаточно кратко зафиксировать причину исключения редкого случая за пределами MVP-1.
+  Для него не требуется отдельный UC, набор критериев приёмки или задача реализации.
 
 - До технического проектирования MUST быть согласованы сквозная функциональная спецификация
   и нефункциональные требования. Для каждого UC MUST быть определены основной, применимые
@@ -89,6 +88,15 @@ Sync Impact Report
   новые риски и изменение ранее принятых компромиссов требуют согласования владельца.
 
 ### VI. Минимально достаточное решение
+
+- Первый выпуск (MVP-1) ограничен согласованными функциями для работы собственной кофейни.
+  При описании сценариев выбираем самый простой путь, достаточный для достижения цели
+  пользователя. Новые функции, экраны, действия и ветви сценариев допускаются только
+  при подтверждённой необходимости для MVP-1.
+- Редкие случаи с незначительными последствиями по умолчанию остаются за пределами MVP-1.
+  Если случай угрожает целостности бонусного счёта, безопасности доступа или выполнению
+  основной операции, предусматриваем минимально достаточную защиту независимо от частоты.
+  Действующие согласованные требования меняются только с одобрения владельца продукта.
 
 - MVP MUST ориентироваться на эксплуатацию в собственной кофейне; масштабирование в SaaS
   учитывается без реализации неподтверждённых возможностей и преждевременной сложности.
@@ -196,4 +204,4 @@ Sync Impact Report
   ИИ-агент сопровождает процесс, проверяет соблюдение конституции и не подменяет приёмку
   владельцем продукта.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-24 | **Last Amended**: 2026-12-24
+**Version**: 1.2.0 | **Ratified**: 2026-12-24 | **Last Amended**: 2026-12-25
